@@ -556,3 +556,7 @@ def list_all_items(self, drive_id: str):
 - [Microsoft Graph API - DriveItem](https://docs.microsoft.com/en-us/graph/api/resources/driveitem)
 - [PnP PowerShell](https://pnp.github.io/powershell/)
 - [PIMPyourDocs SPEC](../SPEC.md)
+
+## Check what search can reveal
+
+Run the [invoice review exercise](../examples/invoice-review.md) with two test identities. Record the source and destination group memberships, including inherited access. Compare titles, search snippets, direct attachments and any AI answer. If the excluded user can see any of them, stop the migration, withdraw the test index and restore the original access path.

@@ -140,3 +140,7 @@ MIT. Because documentation practices shouldn't be proprietary either.
 ---
 
 *PIMPyourDocs: Because your documentation should outlive your vendors.*
+
+## Check an AI-assisted document move
+
+Use the [portable extraction exercise](examples/invoice-review.md) to check a table, an omitted field and a denied search after moving a document.
